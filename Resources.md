@@ -2,6 +2,16 @@
 
 > _For saving templates/palettes locally do: **Right-Click** &rarr; **Save As**_
 
+[<img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png"
+     alt="Palette for Delta"
+     height="128">](https://github.com/Delta-Icons/Linux/raw/master/resources/palette/Palette.svg)
+
+<a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl"><img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" style="width:188px;height:100px;"></a> <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase"><img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" style="width:188px;height:100px;"></a>
+
+<a href="/Delta-Icons/docs/raw/master/templates/template.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" style="width:412px;height:128px;"></a>
+
+<a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" style="width:412px;height:128px;"></a>
+
 ## Font
 
 > If the original icon consists of just one or two letters, you may trace that letter instead of using these fonts
