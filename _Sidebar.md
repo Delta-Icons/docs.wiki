@@ -1,7 +1,7 @@
 ## 🏠 Main
 
-- 📐 [Guidelines](./Guidelines)
 - 🎨 [Resources](./Resources)
+- 📐 [Guidelines](./Guidelines)
 
 ## 📥 Contributing
 
