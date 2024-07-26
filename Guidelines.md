@@ -42,6 +42,7 @@
 
 - <span>$\textcolor{#56595B}{\textsf{⬤}}$ <code>Davy's Grey #56595B</code></span> as default Black
 
-- <span>$\textcolor{#FF837D}{\textsf{⬤}}$ <code>Coral Pink #FF837D</code></span> as default Red and <span>$\textcolor{#BA6561}{\textsf{⬤}}$ <code>Fuzzy Wuzzy #BA6561</code></span> as default Dark Red. Shades of Red are specifically for shading purposes
+- <span>$\textcolor{#FF837D}{\textsf{⬤}}$ <code>Coral Pink #FF837D</code></span> as default Red and <span>$\textcolor{#BA6561}{\textsf{⬤}}$ <code>Fuzzy Wuzzy #BA6561</code></span> as default Dark Red
+  - Shades of Red are specifically for shading purposes
 
-- Transparencies — White (25%, 50%, 70%) and Black (15%, 25%) can be used as overlay for additional shading
+- White (25%, 50%, 70%) and Black (15%, 25%) transparencies can be used as overlay for additional shading
