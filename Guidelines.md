@@ -29,7 +29,7 @@
 ## Fonts
 
 ### [Now](/Delta-Icons/docs/wiki/Resources#fonts)
-- Main font
+- Used as a main font
 - Use Now Alt from the same family for alternate lowercase 'a' letter
 
 ### [Aleo](/Delta-Icons/docs/wiki/Resources#fonts)
