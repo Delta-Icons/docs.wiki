@@ -6,8 +6,8 @@
 
 > If the original icon consists of just one or two letters, you may trace that letter instead of using these fonts
 
-- [Now](https://www.1001fonts.com/now-font.html?text=Delta%20Icons) (Sans-serif) — <u>main font</u>; use Now Alt from the same family for alternate lowercase 'a' letter
-- [Aleo](https://www.1001fonts.com/aleo-font.html?text=Delta%20Icons) (Serif) — use it only when Serif is needed
+- [Now](/Delta-Icons/docs/wiki/Resources#fonts) — <u>main font</u>; use Now Alt from the same family for alternate lowercase 'a' letter
+- [Aleo](/Delta-Icons/docs/wiki/Resources#fonts) — use it only when Serif is needed
 
 # Colors
 
