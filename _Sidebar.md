@@ -1,3 +1,3 @@
 ## Contributing
 
-- [Android](https://github.com/Delta-Icons/android/blob/master/.github/CONTRIBUTING.md)
+- [Android](https://github.com/Delta-Icons/resources/wiki/Contributing-to-Android)
