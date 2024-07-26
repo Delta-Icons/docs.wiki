@@ -9,22 +9,3 @@
 * When saving the SVG, save it as an Optimized SVG to reduce hard disk space.
 * If you use the text tool on the icon, it is strongly recommended to convert the text using `Object to Path`, this is so it can display correctly in the DEs (Desktop Environments).
 * Clipping and Masking can't be used as it will not be correctly displayed in DEs and other applications, instead use `Union, Difference, Intersection, etc.`
-
-## Resources for Contributions
-
-
-(Right-Click &rarr; Save as)
-
-[<img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png"
-     alt="Palette for Delta"
-     height="128">](https://github.com/Delta-Icons/Linux/raw/master/resources/palette/Palette.svg)
-
-<a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl"><img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" style="width:188px;height:100px;"></a> <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase"><img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" style="width:188px;height:100px;"></a>
-
-<a href="/Delta-Icons/docs/raw/master/templates/template.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" style="width:412px;height:128px;"></a>
-
-<a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" style="width:412px;height:128px;"></a>
-
-
-## Font 
-[Now](https://www.1001fonts.com/now-font.html) (Use Now Alt from the same family for alternate lowercase "a") (Make sure to convert font to path on SVG before saving.)
