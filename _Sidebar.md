@@ -1,9 +1,9 @@
-## Main
+## 🏠 Main
 
-- [Guidelines](./Guidelines)
-- [Resources](./Resources)
+- 📐 [Guidelines](./Guidelines)
+- 🎨 [Resources](./Resources)
 
-## Contributing
+## 📥 Contributing
 
-- [Android](./Contributing-to-Android)
-- [Linux](./Contributing-to-Linux)
+- 🤖 [Android](./Contributing-to-Android)
+- 🐧 [Linux](./Contributing-to-Linux)
