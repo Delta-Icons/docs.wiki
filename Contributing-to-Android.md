@@ -8,7 +8,7 @@ In case you wanna contribute to Delta you need:
 - a fork of this repo
 - an SVG icon
 - an 192x192px PNG icon
-- ComponentInfo(s) of the target app ([?](#componentinfo))
+- ComponentInfo(s)<sup>[?](#componentinfo)</sup> of the target app 
 
 ## Info
 
