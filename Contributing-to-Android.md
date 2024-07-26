@@ -8,7 +8,7 @@ In case you wanna contribute to Delta you need:
 - a fork of this repo
 - an SVG icon
 - an 192x192px PNG icon
-- ComponentInfo(s) of the target app ([?](#gathering-componentinfo))
+- ComponentInfo(s) of the target app ([?](#componentinfo))
 
 ## Info
 
@@ -145,27 +145,48 @@ If the existing icon rebranded, don't overwrite it with a new one, do the follow
 
 5. If the ComponentInfo also changed after rebranding, replace `old_icon` with `old_icon_alt_1` in [app/src/main/assets/appfilter.xml](/Delta-Icons/android/tree/master/app/src/main/assets/appfilter.xml) and [app/src/main/res/xml/appfilter.xml](/Delta-Icons/android/tree/master/app/src/main/res/xml/appfilter.xml) (the alternative icon will be linked with the old ComponentInfos for back compability)
 
-# Resources
+# [Resources](/Delta-Icons/docs/wiki/Resources)
 
-> See palettes and templates [here](/Delta-Icons/docs/wiki/Resources)
+<p>
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png" alt="Delta Palette" width="250px">
+  </a>
+  <a href="/Delta-Icons/docs/raw/master/templates/template.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" width="250px">
+  </a>
+  <a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" width="250px">
+  </a>
+</p>
+<p>
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.gpl">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
+  </a>
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" width="146px">
+  </a>
+</p>
 
 ## Requests
 
 If you wanna help close icon requests from users, you can take a look at [contribs/requests.yml](/Delta-Icons/android/tree/master/contribs/requests.yml) where all requests are stored. The file updates periodically.
 
-## Gathering ComponentInfo
+## ComponentInfo
 
-ComponentInfo is what your launcher uses to know which apps get which icons in our icon pack.
+ComponentInfo is what your launcher uses to know which apps get which icons in icon packs.
 
 You may use these tools to find each app's СomponentInfo(s):
 - [Icon Pusher](https://iconpusher.com/) by [Southpaw](https://southpaw.dev)
 - [Icon Request](https://github.com/Kaiserdragon2/IconRequest/releases) by [Kaiserdragon2](https://github.com/Kaiserdragon2)
 
-# Building via GitHub Actions
+# Build
+
+
+## GitHub Actions
 
 > Everything described here must be done in your fork
 
-## Creating Secrets
+### Creating Secrets
 
 Go to `Settings → Secrets and Variables` and create the following repository secrets:
 
@@ -196,7 +217,7 @@ You can generate a new keystore with `keytool -genkeypair -alias android -keypas
 
 To encode the keystore, use `cat android.keystore | base64 | tr -d '\n' > android.keystore.base64` or do it with any online tool.
 
-## Run Workflow
+### Run Workflow
 
 1. Go to **Actions**
 2. Select **Build FOSS**
