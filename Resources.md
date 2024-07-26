@@ -1,9 +1,10 @@
-> _For saving templates/palettes locally do: **Right-Click** &rarr; **Save As**_
+> _For saving assets locally do: **Right-Click** &rarr; **Save As**_
 
 # Fonts
 
-- [Now](https://www.1001fonts.com/now-font.html?text=Delta%20Icons) (Sans-serif) — <u>main font</u>; use Now Alt from the same family for alternate lowercase 'a' letter
-- [Aleo](https://www.1001fonts.com/aleo-font.html?text=Delta%20Icons) (Serif) — use it only when Serif is needed
+- [Aleo](https://www.1001fonts.com/download/aleo.zip) (Serif) <sup>[demo](https://www.1001fonts.com/aleo-font.html?text=Delta%20Icons)</sup>
+- [Now](https://www.1001fonts.com/download/now.zip) (Sans-serif) <sup>[demo](https://www.1001fonts.com/now-font.html?text=Delta%20Icons)</sup>
+
 
 # Icon Template
 
