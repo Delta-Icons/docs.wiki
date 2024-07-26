@@ -4,7 +4,7 @@
 
 [<img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png"
      alt="Palette for Delta"
-     height="128">](https://github.com/Delta-Icons/Linux/raw/master/resources/palette/Palette.svg)
+     height="128">](/Delta-Icons/docs/raw/master/palettes/palette.svg)
 
 <a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl"><img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" style="width:188px;height:100px;"></a> <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase"><img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" style="width:188px;height:100px;"></a>
 
