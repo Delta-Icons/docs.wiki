@@ -30,26 +30,12 @@
 
 </p>
 
-
-
 # Font
 
 > If the original icon consists of just one or two letters, you may trace that letter instead of using these fonts
 
 - [Now](https://www.1001fonts.com/now-font.html?text=Delta%20Icons) (Sans-serif) — <u>main font</u>; use Now Alt from the same family for alternate lowercase 'a' letter
 - [Aleo](https://www.1001fonts.com/aleo-font.html?text=Delta%20Icons) (Serif) — use it only when Serif is needed
-
-## Requests
-
-If you wanna help close icon requests from users, you can take a look at [contribs/requests.yml](/Delta-Icons/android/tree/master/contribs/requests.yml) where all requests are stored. The file updates periodically.
-
-## Gathering ComponentInfo
-
-ComponentInfo is what your launcher uses to know which apps get which icons in our icon pack.
-
-You may use these tools to find each app's СomponentInfo(s):
-- [Icon Pusher](https://iconpusher.com/) by [Southpaw](https://southpaw.dev)
-- [Icon Request](https://github.com/Kaiserdragon2/IconRequest/releases) by [Kaiserdragon2](https://github.com/Kaiserdragon2)
 
 # Icon Template
 
