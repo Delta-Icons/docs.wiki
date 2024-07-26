@@ -1,71 +1,18 @@
 > _For saving templates/palettes locally do: **Right-Click** &rarr; **Save As**_
 
-# Quick Access
-
-<p>
-
-  <a href="/Delta-Icons/docs/raw/master/palettes/palette.svg">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png" alt="Delta Palette" width="250px">
-  </a>
-
-  <a href="/Delta-Icons/docs/raw/master/templates/template.svg">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" width="250px">
-  </a>
-
-  <a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" width="250px">
-  </a>
-
-</p>
-
-<p>
-
-  <a href="/Delta-Icons/docs/raw/master/palettes/palette.gpl">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
-  </a>
-
-  <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" width="146px">
-  </a>
-
-</p>
-
-# Font
-
-> If the original icon consists of just one or two letters, you may trace that letter instead of using these fonts
+# Fonts
 
 - [Now](https://www.1001fonts.com/now-font.html?text=Delta%20Icons) (Sans-serif) — <u>main font</u>; use Now Alt from the same family for alternate lowercase 'a' letter
 - [Aleo](https://www.1001fonts.com/aleo-font.html?text=Delta%20Icons) (Serif) — use it only when Serif is needed
 
 # Icon Template
 
-## Rules
-
-- Canvas size must be 192x192px, the icon size according to the template below
-- If the original logo doesn't contain small details or doesn't make up most of the background layer (circle/square/etc.) as designed, keep the logo size between 73-80px
-
 |<img src="/Delta-Icons/docs/raw/master/templates/template.svg" width="177" height="177">|<img src="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg" width="547,705" height="600">|
 |---|---|
 
-# Colors
+# Palette
 
-## Rules 
-
-- [ <span>$\textcolor{#56595B}{\textsf{⬤}}$ <code>#56595B</code> <i>Davy's grey</i></span> ] as default Black
-
-- [ <span>$\textcolor{#FF837D}{\textsf{⬤}}$ <code>#FF837D</code> <i>Coral pink</i></span> ] as default Red and [ <span>$\textcolor{#BA6561}{\textsf{⬤}}$ <code>#BA6561</code> <i>Fuzzy Wuzzy</i></span> ] as default Dark Red. Shades of Red are specifically for shading purposes
-
-- Transparencies — White (25%, 50%, 70%) and Black (15%, 25%) can be used as overlay for additional shading
-
-## Palette
-
-> Palette variants are hidden under spoilers below
-
-<details>
-  <summary>Full</summary>
-  <br>
-  <img src="/Delta-Icons/docs/raw/master/palettes/palette.svg">
-</details>
+<img src="/Delta-Icons/docs/raw/master/palettes/palette.svg">
 
 <details>
   <summary>Simple</summary>
@@ -74,7 +21,7 @@
 </details>
 
 <details>
-<summary>HTML</summary>
+<summary>Table</summary>
   <br>
   <table>
     <thead>
