@@ -1,5 +1,6 @@
 ## Main
 
+- [Guidelines](./Guidelines)
 - [Resources](./Resources)
 
 ## Contributing
