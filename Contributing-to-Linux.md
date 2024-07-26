@@ -15,15 +15,15 @@
 
 (Right-Click &rarr; Save as)
 
-[<img src="https://github.com/Delta-Icons/Linux/blob/master/resources/button_palette.png"
+[<img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png"
      alt="Palette for Delta"
      height="128">](https://github.com/Delta-Icons/Linux/raw/master/resources/palette/Palette.svg)
 
-<a href="https://raw.githubusercontent.com/Delta-Icons/Linux/master/resources/palette/Palette.gpl"><img src="https://github.com/Delta-Icons/Linux/blob/master/resources/buttons/button_gpl.png" alt=".GPL Palette" style="width:188px;height:100px;"></a> <a href="https://raw.githubusercontent.com/Delta-Icons/Linux/master/resources/palette/Palette.ase"><img src="https://github.com/Delta-Icons/Linux/blob/master/resources/buttons/button_ase.png" alt=".ASE Palette" style="width:188px;height:100px;"></a>
+<a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl"><img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" style="width:188px;height:100px;"></a> <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase"><img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" style="width:188px;height:100px;"></a>
 
-<a href="https://github.com/Delta-Icons/Linux/raw/master/resources/template/template.svg"><img src="https://github.com/Delta-Icons/Linux/blob/master/resources/button_template.png" alt="Icon Template for Delta" style="width:412px;height:128px;"></a>
+<a href="/Delta-Icons/docs/raw/master/templates/template.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" style="width:412px;height:128px;"></a>
 
-<a href="https://github.com/Delta-Icons/Linux/raw/master/resources/template/template_tutorial.svg"><img src="https://github.com/Delta-Icons/Linux/blob/master/resources/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" style="width:412px;height:128px;"></a>
+<a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg"><img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" style="width:412px;height:128px;"></a>
 
 
 ## Font 
