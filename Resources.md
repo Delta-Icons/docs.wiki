@@ -22,7 +22,7 @@
 
 <p>
 
-  <a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl">
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.gpl">
     <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
   </a>
 
