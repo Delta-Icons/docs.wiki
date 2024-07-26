@@ -1,7 +1,6 @@
-## Resources
+## Main
 
-- [Palette](./Palette)
-- [Template](./Template)
+- [Resources](./Resources)
 
 ## Contributing
 
