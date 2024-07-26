@@ -1,8 +1,6 @@
-# Resources
-
 > _For saving templates/palettes locally do: **Right-Click** &rarr; **Save As**_
 
-## Quick Access
+# Quick Access
 
 <p>
 
@@ -34,7 +32,7 @@
 
 
 
-## Font
+# Font
 
 > If the original icon consists of just one or two letters, you may trace that letter instead of using these fonts
 
@@ -53,9 +51,9 @@ You may use these tools to find each app's СomponentInfo(s):
 - [Icon Pusher](https://iconpusher.com/) by [Southpaw](https://southpaw.dev)
 - [Icon Request](https://github.com/Kaiserdragon2/IconRequest/releases) by [Kaiserdragon2](https://github.com/Kaiserdragon2)
 
-## Icon Template
+# Icon Template
 
-### Rules
+## Rules
 
 - Canvas size must be 192x192px, the icon size according to the template below
 - If the original logo doesn't contain small details or doesn't make up most of the background layer (circle/square/etc.) as designed, keep the logo size between 73-80px
@@ -63,9 +61,9 @@ You may use these tools to find each app's СomponentInfo(s):
 |<img src="/Delta-Icons/docs/raw/master/templates/template.svg" width="177" height="177">|<img src="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg" width="547,705" height="600">|
 |---|---|
 
-## Colors
+# Colors
 
-### Rules 
+## Rules 
 
 - [ <span>$\textcolor{#56595B}{\textsf{⬤}}$ <code>#56595B</code> <i>Davy's grey</i></span> ] as default Black
 
@@ -73,7 +71,7 @@ You may use these tools to find each app's СomponentInfo(s):
 
 - Transparencies — White (25%, 50%, 70%) and Black (15%, 25%) can be used as overlay for additional shading
 
-### Palette
+## Palette
 
 > Palette variants are hidden under spoilers below
 
@@ -164,7 +162,7 @@ You may use these tools to find each app's СomponentInfo(s):
   </table>
 </details>
 
-#### Graphic Editors
+### Graphic Editors
 
 - [Adobe Swatch Exchange Palette](/Delta-Icons/docs/raw/master/palettes/palette.ase) (Illustrator, Photoshop)
 
