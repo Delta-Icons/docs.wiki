@@ -10,14 +10,6 @@
     <img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png" alt="Delta Palette" width="250px">
   </a>
 
-  <a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
-  </a>
-
-  <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase">
-    <img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" width="146px">
-  </a>
-
   <a href="/Delta-Icons/docs/raw/master/templates/template.svg">
     <img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" width="250px">
   </a>
@@ -27,6 +19,20 @@
   </a>
 
 </p>
+
+<p>
+
+  <a href="/Delta-Icons/docs/raw/master/resources/palettes/palette.gpl">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
+  </a>
+
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" width="146px">
+  </a>
+
+</p>
+
+
 
 ## Font
 
