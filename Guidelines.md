@@ -1,3 +1,33 @@
+# [Resources](/Delta-Icons/docs/wiki/Resources)
+
+<p>
+
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_palette.png" alt="Delta Palette" width="250px">
+  </a>
+
+  <a href="/Delta-Icons/docs/raw/master/templates/template.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template.png" alt="Icon Template for Delta" width="250px">
+  </a>
+
+  <a href="/Delta-Icons/docs/raw/master/templates/template_tutorial.svg">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_template-tutorial.png" alt="Icon Template Tutorial for Delta" width="250px">
+  </a>
+
+</p>
+
+<p>
+
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.gpl">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_gpl.png" alt=".GPL Palette" width="146px">
+  </a>
+
+  <a href="/Delta-Icons/docs/raw/master/palettes/palette.ase">
+    <img src="/Delta-Icons/docs/raw/master/.github/images/button_ase.png" alt=".ASE Palette" width="146px">
+  </a>
+
+</p>
+
 # Icon Template
 - Canvas size must be 192x192px, the icon size according to the template below
 - If the original logo doesn't contain small details or doesn't make up most of the background layer (circle/square/etc.) as designed, keep the logo size between 73-80px
